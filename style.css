@@ -1,0 +1,45 @@
+.navbar{
+    margin: 25px 0px 0px ;
+}
+a{
+    color: orange;
+    text-decoration: none;
+    margin: 10px;
+}
+.hed{
+   font-size: 38px; 
+}
+body{
+    background-color: black;
+}
+.main{
+    color: white;
+    display: flow-root;
+    width: 60%;
+    margin: 0 auto;
+    margin-top: 100px;
+    font-size: 20px;
+}
+.maintext{
+    font-size: 80px;
+    margin: 0;
+}
+.main img{
+    float: right;
+    margin-left:50px;
+    
+}
+.main p {
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+.main h5{
+    font-size: 25px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-weight: 400;
+}
+.main button{
+    margin: 10px 200px;
+}
+
